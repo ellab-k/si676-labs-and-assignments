@@ -1,17 +1,19 @@
 OMEKA S
 https://ellabro.si676.si.umich.edu/omekasite/s/loc_colors_tell_story/page/home
 
-
-Collection Builder
-
-
-
-
-
-
-
-
-Omkea S --> Dec 19, 2026 --> Create
+Omeka S --> Dec 19, 2026 --> Create
 Job details / Log:		
 Added: 43 items
 Added: 42 media
+
+
+Collection Builder
+https://ellab-k.github.io/ebk-si676-cb/
+
+I had issues getting the images to properly render but all of the data is present.
+
+
+
+
+
+
