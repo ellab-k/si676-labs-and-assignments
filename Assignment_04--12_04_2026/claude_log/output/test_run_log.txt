@@ -1,0 +1,8 @@
+metadata_fields.tsv (item 6): missing required Creator
+metadata_fields.tsv (item 7): missing required Creator
+metadata_fields.tsv (item 9): missing required Creator
+metadata_fields.tsv (item 10): missing required Creator
+metadata_fields.tsv (item 21): missing required Medium, Language, Image
+metadata_fields.tsv (item 25): missing required Creator
+metadata_fields.tsv (item 38): missing required Creator
+Wrote 45 items to output/transformed_metadata.csv
